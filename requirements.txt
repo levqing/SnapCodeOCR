@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+openai
+pillow
+requests
+pyperclip
+pynput
+python-multipart
+tomli; python_version < "3.11"

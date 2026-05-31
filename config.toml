@@ -1,0 +1,12 @@
+[service]
+url = "https://your-domain.com/v1/ocr/code"
+token = "replace_me"
+timeout_sec = 30
+
+[hotkey]
+trigger = "<ctrl>+<alt>+o"
+
+[behavior]
+copy_field = "text"
+poll_interval_ms = 200
+max_wait_sec = 20
